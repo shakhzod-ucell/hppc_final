@@ -18,10 +18,10 @@ The main questions are:
 
 ## Dataset and model
 
-The initial dataset will be **MNIST**, loaded through `torchvision`. We will use
-the same model, preprocessing, optimizer, batch-size conventions, and training
-workload when comparing implementations. CIFAR-10 may be used as a larger
-follow-up workload if time and compute resources allow.
+The project uses **CIFAR-10**, loaded through `torchvision`, for the primary
+experiments. The serial, MPI Allreduce, and PyTorch DDP implementations use the
+same preprocessing, CifarCNN model, optimizer settings, batch-size conventions,
+and training workload so that their results can be compared consistently.
 
 ## Implementations
 
@@ -64,8 +64,9 @@ test. Setup and run commands will be documented here alongside the finished
 implementation. Benchmark results will include the platform, hardware,
 software versions, dataset settings, and worker configuration.
 
-No performance results are reported yet; they will be added after the
-implementations and experiments are complete.
+The serial baseline is implemented and records elapsed time, throughput,
+training loss, and test accuracy to CSV files in `results/`. MPI, DDP, and
+scaling results will be added after the parallel implementations are complete.
 
 ## Project requirements
 

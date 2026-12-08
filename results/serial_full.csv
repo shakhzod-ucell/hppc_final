@@ -1,0 +1,2 @@
+implementation,dataset,model,platform,device,workers,epochs,global_batch_size,local_batch_size,train_samples_per_epoch,elapsed_sec,samples_per_sec,final_train_loss,test_accuracy,seed
+serial,CIFAR10,CifarCNN,Windows-11-10.0.26200-SP0,cpu,1,1,128,128,50000,76.048411,657.476,2.294631,0.1356,42
